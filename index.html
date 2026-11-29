@@ -8,23 +8,23 @@
   <meta name="keywords" content="Ranthambhor safari booking, Ranthambore safari, Ranthambore Jeep safari, Ranthambore Canter safari, Ranthambore National Park safari, Sawai Madhopur safari booking, tiger safari Ranthambore, Ranthambore tour operator, wildlife safari Rajasthan" />
   <meta name="robots" content="index, follow" />
   <meta name="author" content="Ranthambhor Safari Booking" />
-  <link rel="canonical" href="https://ranthambhorsafaribooking.com/" />
+  <link rel="canonical" href="https://ranthambhorsafaribooking.netlify.app/" />
 
-  <!-- Open Graph (Facebook, WhatsApp share) -->
+  <!-- Open Graph -->
   <meta property="og:title" content="Ranthambhor Safari Booking | Jeep & Canter Safari Ranthambore" />
   <meta property="og:description" content="Book your Ranthambore safari with a trusted local operator. Jeep & Canter safaris available. Call +91 87408 27702." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://ranthambhorsafaribooking.com/" />
+  <meta property="og:url" content="https://ranthambhorsafaribooking.netlify.app/" />
   <meta property="og:image" content="https://images.pexels.com/photos/2541239/pexels-photo-2541239.jpeg" />
 
-  <!-- Schema.org Structured Data for Google -->
+  <!-- Schema.org -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "TravelAgency",
     "name": "Ranthambhor Safari Booking",
     "description": "Trusted local safari booking operator for Ranthambore National Park. Jeep & Canter safari bookings in Sawai Madhopur, Rajasthan.",
-    "url": "https://ranthambhorsafaribooking.com/",
+    "url": "https://ranthambhorsafaribooking.netlify.app/",
     "telephone": "+918740827702",
     "email": "sainigolu57@gmail.com",
     "address": {
@@ -39,222 +39,351 @@
   }
   </script>
 
-  <link rel="stylesheet" href="style-v2.css?v=4">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style-v2.css?v=5">
 </head>
 <body>
-  <!-- HERO / HEADER -->
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">🐅</span>
+        <span class="logo-text">Ranthambhor Safari</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#booking" class="nav-btn">Book Now</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
   <header class="hero">
-    <div class="overlay"></div>
-    <div class="hero-content">
-      <div class="badge">Trusted Local Safari Operator – Sawai Madhopur</div>
-      <h1>Ranthambhor Safari Booking</h1>
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+    <div class="hero-content fade-up">
+      <div class="badge glass">
+        <span class="badge-dot"></span>
+        Trusted Local Safari Operator – Sawai Madhopur
+      </div>
+      <h1>Ranthambhor<br><span class="highlight">Safari Booking</span></h1>
       <p class="hero-subtitle">
-        Book your Jeep &amp; Canter safari in Ranthambore National Park, Sawai Madhopur – guided by a trusted local operator.
+        Book your Jeep &amp; Canter safari in Ranthambore National Park — guided by experienced local operators for an unforgettable wildlife experience.
       </p>
       <div class="hero-actions">
-        <a href="#booking" class="btn primary">Book Safari Now</a>
-        <a href="tel:+918740827702" class="btn outline">
-          📞 Call: +91&nbsp;87408&nbsp;27702
+        <a href="#booking" class="btn btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          Book Safari Now
         </a>
-        <a href="https://wa.me/918740827702" target="_blank" class="btn outline">
-          💬 WhatsApp Us
+        <a href="tel:+918740827702" class="btn btn-glass">
+          📞 Call Now
+        </a>
+        <a href="https://wa.me/918740827702" target="_blank" class="btn btn-whatsapp">
+          💬 WhatsApp
         </a>
       </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>500+</strong>
+          <span>Happy Tourists</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>10+</strong>
+          <span>Safari Zones</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <strong>4.8★</strong>
+          <span>Rated Service</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow"></div>
     </div>
   </header>
 
-  <!-- MAIN CONTENT -->
   <main>
 
-    <!-- ABOUT SECTION -->
-    <section class="section">
+    <!-- ABOUT -->
+    <section id="about" class="section">
       <div class="section-inner">
-        <h2>About Ranthambore National Park</h2>
-        <p class="section-text">
+        <div class="section-label fade-up">Discover</div>
+        <h2 class="section-title fade-up">About Ranthambore National Park</h2>
+        <p class="section-text fade-up">
           Ranthambore National Park is one of India's most famous tiger reserves, located near Sawai Madhopur in Rajasthan. 
-          Known for its majestic Bengal tigers, ancient Ranthambore Fort, serene lakes and diverse wildlife.
+          Known for its majestic Bengal tigers, the ancient Ranthambore Fort, serene lakes, and incredibly diverse wildlife.
         </p>
-        <p class="section-text">
-          Safari zones cover different landscapes – dense forests, open grasslands and lakesides – where you can spot tigers, 
-          leopards, sloth bears, crocodiles, deer and over 300 species of birds.
+        <p class="section-text fade-up">
+          Safari zones cover different landscapes — dense forests, open grasslands, and lakesides — where you can spot tigers, 
+          leopards, sloth bears, crocodiles, deer, and over 300 species of birds.
         </p>
 
-        <div class="pill-row">
-          <span class="pill">🐅 Bengal Tigers</span>
-          <span class="pill">🚙 Jeep &amp; Canter Safaris</span>
-          <span class="pill">📅 Season: Oct – Jun</span>
-          <span class="pill">📍 Sawai Madhopur, Rajasthan</span>
+        <div class="feature-grid fade-up">
+          <div class="feature-item">
+            <div class="feature-icon">🐅</div>
+            <h4>Bengal Tigers</h4>
+            <p>Home to over 80 tigers in the wild</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🚙</div>
+            <h4>Jeep &amp; Canter</h4>
+            <p>Both safari vehicles available daily</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📅</div>
+            <h4>Oct – June</h4>
+            <p>Best season for wildlife sightings</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📍</div>
+            <h4>Sawai Madhopur</h4>
+            <p>Well-connected by road &amp; rail</p>
+          </div>
         </div>
 
-        <div class="info-box">
-          <strong>Best time to visit:</strong> October to June is the main safari season. 
-          Summer months (April–June) offer higher chances of tiger sightings near water bodies.
+        <div class="info-banner fade-up">
+          <div class="info-icon">💡</div>
+          <div>
+            <strong>Pro Tip:</strong> Summer months (April–June) offer the highest chances of tiger sightings 
+            as animals gather near water bodies. Book early for best availability!
+          </div>
         </div>
       </div>
     </section>
 
     <!-- WHY CHOOSE US -->
-    <section class="section soft">
+    <section id="why" class="section section-dark">
       <div class="section-inner">
-        <h2>Why Choose Ranthambhor Safari Booking?</h2>
-        <p class="section-text">
+        <div class="section-label fade-up">Our Promise</div>
+        <h2 class="section-title fade-up">Why Choose Ranthambhor Safari Booking?</h2>
+        <p class="section-text fade-up">
           We are a trusted local safari operator based in Sawai Madhopur with years of experience in Ranthambore safaris.
         </p>
 
-        <div class="card-row">
+        <div class="card-grid fade-up">
           <div class="card">
-            <h3>🏡 Local Expertise</h3>
-            <p>
-              We know every zone, every trail. Get the best advice on Jeep vs Canter, morning vs afternoon safari, and zone selection.
-            </p>
+            <div class="card-icon">🏡</div>
+            <h3>Local Expertise</h3>
+            <p>We know every zone and every trail. Get the best advice on Jeep vs Canter, morning vs afternoon safari, and zone selection for maximum sightings.</p>
           </div>
           <div class="card">
-            <h3>✅ Easy Booking Process</h3>
-            <p>
-              Fill the form, call or WhatsApp us – get instant availability, transparent pricing and quick confirmation.
-            </p>
+            <div class="card-icon">⚡</div>
+            <h3>Easy Booking Process</h3>
+            <p>Fill the form, call, or WhatsApp us — get instant availability, transparent pricing, and quick confirmation within hours.</p>
           </div>
           <div class="card">
-            <h3>🤝 Complete Assistance</h3>
-            <p>
-              Help with travel planning, hotel suggestions near Sawai Madhopur, and coordination on safari day for a hassle-free experience.
-            </p>
+            <div class="card-icon">🤝</div>
+            <h3>Complete Assistance</h3>
+            <p>Help with travel planning, hotel suggestions near Sawai Madhopur, and full coordination on safari day for a hassle-free experience.</p>
           </div>
-        </div>
-
-        <div class="info-box">
-          <strong>Note:</strong> All safaris are operated by the forest department in official vehicles 
-          and are subject to permit availability and park regulations.
+          <div class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Safe &amp; Trusted</h3>
+            <p>All safaris operated by the forest department in official vehicles. We ensure your permits, safety, and park regulation compliance.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT DETAILS SECTION -->
+    <!-- CONTACT -->
     <section id="contact" class="section">
       <div class="section-inner">
-        <h2>Contact Us</h2>
-        <p class="section-text">
-          Reach out to us anytime for safari bookings, availability checks, or any queries about Ranthambore.
+        <div class="section-label fade-up">Get in Touch</div>
+        <h2 class="section-title fade-up">Contact Us</h2>
+        <p class="section-text fade-up">
+          Reach out anytime for safari bookings, availability checks, or any queries about Ranthambore.
         </p>
 
-        <div class="card-row">
-          <div class="card contact-card">
-            <h3>📞 Phone</h3>
-            <p><a href="tel:+918740827702">+91 87408 27702</a></p>
-            <p class="contact-note">Call us between 6 AM – 9 PM</p>
-          </div>
-          <div class="card contact-card">
-            <h3>💬 WhatsApp</h3>
-            <p><a href="https://wa.me/918740827702" target="_blank">+91 87408 27702</a></p>
-            <p class="contact-note">Message anytime, we reply fast</p>
-          </div>
-          <div class="card contact-card">
-            <h3>📧 Email</h3>
-            <p><a href="mailto:sainigolu57@gmail.com">sainigolu57@gmail.com</a></p>
-            <p class="contact-note">We respond within 24 hours</p>
-          </div>
-          <div class="card contact-card">
-            <h3>📍 Location</h3>
-            <p>Sawai Madhopur, Rajasthan, India</p>
-            <p class="contact-note">Near Ranthambore National Park</p>
+        <div class="contact-grid fade-up">
+          <a href="tel:+918740827702" class="contact-card">
+            <div class="contact-icon">📞</div>
+            <h3>Phone</h3>
+            <p class="contact-value">+91 87408 27702</p>
+            <span class="contact-note">Call us 6 AM – 9 PM</span>
+          </a>
+          <a href="https://wa.me/918740827702" target="_blank" class="contact-card">
+            <div class="contact-icon">💬</div>
+            <h3>WhatsApp</h3>
+            <p class="contact-value">+91 87408 27702</p>
+            <span class="contact-note">We reply within minutes</span>
+          </a>
+          <a href="mailto:sainigolu57@gmail.com" class="contact-card">
+            <div class="contact-icon">📧</div>
+            <h3>Email</h3>
+            <p class="contact-value">sainigolu57@gmail.com</p>
+            <span class="contact-note">Response within 24 hours</span>
+          </a>
+          <div class="contact-card">
+            <div class="contact-icon">📍</div>
+            <h3>Location</h3>
+            <p class="contact-value">Sawai Madhopur</p>
+            <span class="contact-note">Rajasthan, India</span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- BOOKING FORM -->
-    <section id="booking" class="section soft">
+    <section id="booking" class="section section-dark">
       <div class="section-inner">
-        <h2>Safari Booking Form</h2>
-        <p class="section-text">
-          Fill in your details below and we will get back to you with safari availability, pricing and booking confirmation.
+        <div class="section-label fade-up">Reserve Your Spot</div>
+        <h2 class="section-title fade-up">Safari Booking Form</h2>
+        <p class="section-text fade-up">
+          Fill in your details below and we'll get back to you with availability, pricing, and booking confirmation.
         </p>
 
-        <form action="https://api.web3forms.com/submit" method="POST" class="enquiry-form">
-          <!-- Web3Forms setup -->
+        <form action="https://api.web3forms.com/submit" method="POST" class="booking-form fade-up">
           <input type="hidden" name="access_key" value="2b18422e-c0c7-432a-9b38-b52bbbbacd17" />
           <input type="hidden" name="from_name" value="Ranthambhor Safari Booking Website" />
           <input type="hidden" name="subject" value="New Safari Booking – Ranthambhor Safari Booking" />
-          <!-- spam protection -->
           <input type="checkbox" name="botcheck" style="display:none;" />
 
-          <div class="form-row">
-            <div class="field">
-              <label for="name">Full Name *</label>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="name">Full Name <span class="req">*</span></label>
               <input type="text" id="name" name="name" required placeholder="Enter your full name" />
             </div>
-            <div class="field">
-              <label for="phone">Mobile Number (WhatsApp) *</label>
+            <div class="form-field">
+              <label for="phone">Mobile / WhatsApp <span class="req">*</span></label>
               <input type="tel" id="phone" name="phone" required placeholder="Your WhatsApp number" />
             </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
+            <div class="form-field">
               <label for="email">Email Address</label>
               <input type="email" id="email" name="email" placeholder="Your email (optional)" />
             </div>
-            <div class="field">
-              <label for="city">City / State *</label>
+            <div class="form-field">
+              <label for="city">City / State <span class="req">*</span></label>
               <input type="text" id="city" name="city" required placeholder="Where are you from?" />
             </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="date">Preferred Safari Date *</label>
+            <div class="form-field">
+              <label for="date">Safari Date <span class="req">*</span></label>
               <input type="date" id="date" name="date" required />
             </div>
-            <div class="field">
-              <label for="time">Preferred Safari Time *</label>
+            <div class="form-field">
+              <label for="time">Safari Time <span class="req">*</span></label>
               <select id="time" name="time" required>
-                <option value="">Select</option>
-                <option value="Morning">Morning Safari (6:00 AM)</option>
-                <option value="Afternoon">Afternoon Safari (2:30 PM)</option>
-                <option value="Both">Both (Morning &amp; Afternoon)</option>
+                <option value="">Select Time</option>
+                <option value="Morning">🌅 Morning Safari (6:00 AM)</option>
+                <option value="Afternoon">🌇 Afternoon Safari (2:30 PM)</option>
+                <option value="Both">🌄 Both (Morning &amp; Afternoon)</option>
               </select>
             </div>
-          </div>
-
-          <div class="form-row">
-            <div class="field">
-              <label for="persons">Number of Persons *</label>
+            <div class="form-field">
+              <label for="persons">No. of Persons <span class="req">*</span></label>
               <input type="number" id="persons" name="persons" min="1" required placeholder="e.g. 2, 4, 6" />
             </div>
-            <div class="field">
-              <label for="safariType">Safari Type *</label>
+            <div class="form-field">
+              <label for="safariType">Safari Type <span class="req">*</span></label>
               <select id="safariType" name="safariType" required>
-                <option value="">Select Safari Type</option>
-                <option value="Jeep">Jeep Safari (6-seater)</option>
-                <option value="Canter">Canter Safari (20-seater)</option>
+                <option value="">Select Type</option>
+                <option value="Jeep">🚙 Jeep Safari (6-seater)</option>
+                <option value="Canter">🚌 Canter Safari (20-seater)</option>
                 <option value="Any">Any (Jeep or Canter)</option>
               </select>
             </div>
           </div>
 
-          <div class="field">
+          <div class="form-field full-width">
             <label for="message">Additional Details / Special Requests</label>
             <textarea id="message" name="message" rows="4" placeholder="Tell us about your travel dates, hotel, group details or any special request"></textarea>
           </div>
 
-          <button type="submit" class="btn primary full">Submit Booking Request</button>
+          <button type="submit" class="btn btn-primary btn-submit">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Submit Booking Request
+          </button>
         </form>
       </div>
     </section>
 
   </main>
 
+  <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
-      <p class="footer-brand">Ranthambhor Safari Booking</p>
-      <p>Local Safari Operator – Sawai Madhopur, Rajasthan</p>
-      <p class="footer-contact">
-        📞 <a href="tel:+918740827702">+91 87408 27702</a> &nbsp;|&nbsp; 
-        💬 <a href="https://wa.me/918740827702" target="_blank">WhatsApp</a> &nbsp;|&nbsp;
-        📧 <a href="mailto:sainigolu57@gmail.com">Email Us</a>
-      </p>
+      <div class="footer-brand">
+        <span class="logo-icon">🐅</span>
+        <span>Ranthambhor Safari Booking</span>
+      </div>
+      <p class="footer-tagline">Your Trusted Local Safari Operator – Sawai Madhopur, Rajasthan</p>
+      <div class="footer-links">
+        <a href="tel:+918740827702">📞 +91 87408 27702</a>
+        <a href="https://wa.me/918740827702" target="_blank">💬 WhatsApp</a>
+        <a href="mailto:sainigolu57@gmail.com">📧 Email Us</a>
+      </div>
+      <div class="footer-divider"></div>
       <p class="footer-copy">© 2025 Ranthambhor Safari Booking. All rights reserved.</p>
     </div>
   </footer>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/918740827702" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      menuToggle.classList.toggle('active');
+    });
+
+    // Close menu on link click
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+        menuToggle.classList.remove('active');
+      });
+    });
+
+    // Scroll animations
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
 </body>
 </html>
